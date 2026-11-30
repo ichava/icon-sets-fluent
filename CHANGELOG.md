@@ -4,6 +4,10 @@ All notable changes to `ichava/icon-sets-fluent` follow [Keep a Changelog](https
 
 ## [Unreleased]
 
+### Changed
+
+- Synced to `@fluentui/svg-icons` 1.1.347 (microsoft/fluentui-system-icons `4e8620a`): 6 icons added and 7 changed, 4,998 in all (2,481 regular, 2,517 filled). The attribution, the licence record and the docs name the new commit; its `LICENSE` and `NOTICE` are byte-identical to the vendored copies.
+
 ## [0.1.0] - 2026-11-13
 
 First release of `ichava/icon-sets-fluent` (pack plan rank, owner decision of 2026-11-04 to ship every planned pack in v0.1.0).

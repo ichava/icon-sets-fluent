@@ -4,7 +4,7 @@
 
 ## What it ships
 
-4,992 SVGs, addressed by variants -- see [Variants](variants.md). Counted from the tracked
+4,998 SVGs, addressed by variants -- see [Variants](variants.md). Counted from the tracked
 files rather than quoted from prose:
 
 ```bash
@@ -39,7 +39,7 @@ fails if any of that changes.
 
 ## Upstream
 
-Its upstream is the `@fluentui/svg-icons` npm package `1.1.345`, built from microsoft/fluentui-system-icons commit `73ec879` (the repository has no release tags). The version these SVGs came from is recorded in
+Its upstream is the `@fluentui/svg-icons` npm package `1.1.347`, built from microsoft/fluentui-system-icons commit `4e8620a` (the repository has no release tags). The version these SVGs came from is recorded in
 `resources/assets/svg/config.json` under `upstream.current_version`, and the licence text's SHA-256
 under `license.sha256`, rather than written out here, so the two cannot drift.
 

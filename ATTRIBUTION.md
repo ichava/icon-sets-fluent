@@ -13,7 +13,7 @@ Simtabi LLC packages and redistributes the icons. It did not draw them and claim
 
 - **Project**: [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons), source [github.com/microsoft/fluentui-system-icons](https://github.com/microsoft/fluentui-system-icons)
 - **Author**: Microsoft Corporation
-- **Vendored version**: 1.1.345 of `@fluentui/svg-icons` (`upstream.current_version` in `resources/assets/svg/config.json`), upstream ref `73ec879377b1f412f33aca4a128aa967e6c238f0`
+- **Vendored version**: 1.1.347 of `@fluentui/svg-icons` (`upstream.current_version` in `resources/assets/svg/config.json`), upstream ref `4e8620a7c6ba5fba3f3f3f6908dd06b3a9332be6`
 - **Licence**: MIT, SHA-256 `69bc45dc42b9acb96a69823adbc6ae538374e3c0bde169b855b32c48eaaef52f`, recorded as `license.sha256` in `config.json`
 
 The MIT licence lets you use, modify and redistribute the icons, on one condition: the copyright notice and permission notice below go with every copy or substantial portion. This file and the licence text at [`resources/assets/svg/licenses/fluentui-system-icons/LICENSE`](resources/assets/svg/licenses/fluentui-system-icons/LICENSE) ship in the package so those conditions hold wherever the package goes. If you copy the SVGs out of the package, copy this notice with them.
@@ -26,10 +26,10 @@ Size 24 only, regular and filled. The other sizes (10, 12, 16, 20, 28, 32, 48) a
 
 | Variant | Icons | Style |
 |---|---:|---|
-| `regular` | 2,478 | Outlined style at 24 px |
-| `filled` | 2,514 | Solid style at 24 px |
+| `regular` | 2,481 | Outlined style at 24 px |
+| `filled` | 2,517 | Solid style at 24 px |
 
-The upstream licence, verbatim from `LICENSE` at `73ec879377b1f412f33aca4a128aa967e6c238f0`:
+The upstream licence, verbatim from `LICENSE` at `4e8620a7c6ba5fba3f3f3f6908dd06b3a9332be6`:
 
 ```text
 MIT License
