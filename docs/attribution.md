@@ -10,7 +10,7 @@
 
 The icons and this package are owned separately:
 
-- **The icons** are © Microsoft Corporation, under [MIT](https://github.com/microsoft/fluentui-system-icons/blob/73ec879377b1f412f33aca4a128aa967e6c238f0/LICENSE). Simtabi LLC redistributes them and claims no authorship of them.
+- **The icons** are © Microsoft Corporation, under [MIT](https://github.com/microsoft/fluentui-system-icons/blob/4e8620a7c6ba5fba3f3f3f6908dd06b3a9332be6/LICENSE). Simtabi LLC redistributes them and claims no authorship of them.
 - **This package's code** (provider, enum, component, configuration) is © Simtabi LLC, [MIT](../LICENSE).
 
 MIT allows commercial and non-commercial use, modification and redistribution, provided the copyright notice and permission notice accompany every copy. That is a condition, not a courtesy: the upstream notice is reproduced in [`ATTRIBUTION.md`](../ATTRIBUTION.md) at the package root, which ships in the dist archive (`docs/` does not). Keep them with the icons if you copy them out of the package.

@@ -6,7 +6,7 @@
 
 No registry badge: `ichava/icon-sets-fluent` is not on Packagist, and installs come from the GitHub tags.
 
-> Fluent UI System Icons for the Ichava Laravel icon ecosystem: 4,992 SVGs across `regular` (2,478), `filled` (2,514), vendored from `@fluentui/svg-icons`.
+> Fluent UI System Icons for the Ichava Laravel icon ecosystem: 4,998 SVGs across `regular` (2,481), `filled` (2,517), vendored from `@fluentui/svg-icons`.
 
 Requires [`ichava/core`](https://github.com/ichava/core) `^0.1` on PHP `^8.4.1 || ^8.5` and Laravel `^13`.
 

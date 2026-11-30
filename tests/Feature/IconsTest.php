@@ -44,8 +44,8 @@ it(description: 'ships one directory per variant, holding the measured number of
     // docs/architecture.md); a refresh that changes a count changes this table
     // in the same pull request, so a silently shrunk or grown variant fails.
     $expected = [
-        'regular' => 2478,
-        'filled'  => 2514,
+        'regular' => 2481,
+        'filled'  => 2517,
     ];
 
     $files = dirname(__DIR__, 2) . '/resources/assets/svg/files';
