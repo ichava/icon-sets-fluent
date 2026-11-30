@@ -12,7 +12,7 @@
       "microsoft"
     ],
     "version": "0.1.0",
-    "upstream_version": "1.1.345",
+    "upstream_version": "1.1.347",
     "type": "multi",
     "kind": "icon",
     "license": "MIT"
@@ -77,7 +77,7 @@
       "_ref": "73ec879377b1f412f33aca4a128aa967e6c238f0",
       "_repository": "https://github.com/microsoft/fluentui-system-icons"
     },
-    "current_version": "1.1.345",
+    "current_version": "1.1.347",
     "version_check_url": "https://registry.npmjs.org/@fluentui/svg-icons/latest",
     "license": "MIT",
     "update_command": {
