@@ -1,9 +1,10 @@
 # ichava/icon-sets-fluent
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-fluent)](https://packagist.org/packages/ichava/icon-sets-fluent)
 [![Tests](https://github.com/ichava/icon-sets-fluent/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-fluent/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-fluent/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-fluent/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-fluent` is not on Packagist, and installs come from the GitHub tags.
 
 > Fluent UI System Icons for the Ichava Laravel icon ecosystem: 4,998 SVGs across `regular` (2,481), `filled` (2,517), vendored from `@fluentui/svg-icons`.
 

@@ -7,6 +7,7 @@ All notable changes to `ichava/icon-sets-fluent` follow [Keep a Changelog](https
 ### Changed
 
 - Synced to `@fluentui/svg-icons` 1.1.347 (microsoft/fluentui-system-icons `4e8620a`): 6 icons added and 7 changed, 4,998 in all (2,481 regular, 2,517 filled). The attribution, the licence record and the docs name the new commit; its `LICENSE` and `NOTICE` are byte-identical to the vendored copies.
+- The README no longer shows a Packagist version badge. Packagist has no `ichava/icon-sets-fluent`, so the badge rendered as "invalid" and claimed an install path that does not exist; a line under the badges says installs come from the GitHub tags.
 
 ## [0.1.0] - 2026-11-13
 
