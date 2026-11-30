@@ -2,12 +2,12 @@
 
 *Reference.* The 2 variants of `ichava/icon-sets-fluent`, and how to address them.
 
-`ichava/icon-sets-fluent` ships **4,992 icons across 2 variants**. Each variant is a folder under `resources/assets/svg/files/`, and core files every icon under its folder, so the variant is the first segment of the icon path.
+`ichava/icon-sets-fluent` ships **4,998 icons across 2 variants**. Each variant is a folder under `resources/assets/svg/files/`, and core files every icon under its folder, so the variant is the first segment of the icon path.
 
 | Variant | Path | Icons | Style |
 |---|---|---:|---|
-| `regular` | `regular/<name>` | 2,478 | Outlined style at 24 px |
-| `filled` | `filled/<name>` | 2,514 | Solid style at 24 px |
+| `regular` | `regular/<name>` | 2,481 | Outlined style at 24 px |
+| `filled` | `filled/<name>` | 2,517 | Solid style at 24 px |
 
 The default variant is `regular`. Always include the variant in the icon path: `ichava/icon-sets-fluent::regular/home`.
 
